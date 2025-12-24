@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+aiohttp
+apscheduler
+twilio
+supabase
+openai
+qdrant-client
+pydantic>=2
+numpy
+scipy
+TTS
+
